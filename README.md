@@ -1,105 +1,135 @@
 ﻿<div align="center">
 
-```text
-  __  __ ___ _   _ _   _   _     ___  _   _  ____
- |  \/  |_ _| \ | | | | | | |   / _ \| \ | |/ ___|
- | |\/| || ||  \| | |_| | | |  | | | |  \| | |  _
- | |  | || || |\  |  _  | | |__| |_| | |\  | |_| |
- |_|  |_|___|_| \_|_| |_| |_____\___/|_| \_|\____|
-```
+<!-- Animated Cyber-Terminal ASCII Hero Banner -->
+<img src="./assets/hero-banner.svg" alt="Minh Long Cyber Terminal Banner" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Network+%26+System+Engineering+Student+%40+HUTECH;Designing+Resilient+Enterprise+Networks+%26+Security;Cisco+%7C+OSPF+%7C+HSRP+%7C+IPsec+VPN+%7C+Linux+%7C+DMZ)](https://git.io/typing-svg)
+<br/>
 
-[![Email](https://img.shields.io/badge/Email-minhlong234576%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:minhlong234576@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-minhlong234576--maker-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/minhlong234576-maker)
-[![Location](https://img.shields.io/badge/Ho%20Chi%20Minh%20City-Vietnam-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8)]()
+<!-- Animated Bilingual Typing Subtitle -->
+<a href="https://github.com/minhlong234576-maker">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=%F0%9F%8C%90+Network+%26+System+Engineering+Student+%40+HUTECH+(23DTHB2);%F0%9F%94%92+Designing+Resilient+Enterprise+Networks+%26+IPsec+VPNs;%E2%9A%A1+Cisco+IOS+%C2%B7+OSPF+%C2%B7+HSRP+%C2%B7+Linux+%C2%B7+Python+%C2%B7+TypeScript;%F0%9F%8E%AE+Builder+of+JellyVale+Minecraft+SMP+%26+Web+Ecosystem" alt="Typing SVG" />
+</a>
+
+<!-- Quick Contact & Profile Badges -->
+<p>
+  <a href="mailto:minhlong234576@gmail.com">
+    <img src="https://img.shields.io/badge/Email-minhlong234576%40gmail.com-0B1324?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
+  </a>
+  <a href="https://github.com/minhlong234576-maker">
+    <img src="https://img.shields.io/badge/GitHub-minhlong234576--maker-0B1324?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
+  </a>
+  <img src="https://img.shields.io/badge/Ho%20Chi%20Minh%20City-Vietnam-0B1324?style=for-the-badge&logo=googlemaps&logoColor=22D3EE" alt="Location" />
+</p>
+
+<img src="./assets/divider.svg" alt="divider" width="100%" />
 
 </div>
-
----
 
 ### `minhlong@hutech:~$ show running-profile`
 
-```yaml
-┌─────────────────────────────────────────────────────────────────────────┐
-│  USER       : Nguyễn Lý Minh Long (@minhlong234576-maker)               │
-│  EDUCATION  : B.Sc. in Information Technology — HUTECH (Class 23DTHB2)  │
-│  FOCUS      : Computer Networking · System Administration · Security    │
-│  PASSION    : Building high-availability, secure multi-branch networks  │
-│  CURRENTLY  : Deep-diving into Cisco Routing/Switching, Linux & VPNs    │
-│  GOAL       : Network Engineer / System & Security Engineer             │
-└─────────────────────────────────────────────────────────────────────────┘
-```
+<div align="center">
+  <img src="./assets/terminal-about.svg" alt="Show Running Profile Terminal Card" width="100%" />
+</div>
 
-> **VI:** Chào bạn! Mình là **Minh Long**, sinh viên ngành Công nghệ Thông tin tại **HUTECH**. Mình tập trung nghiên cứu và triển khai hạ tầng mạng doanh nghiệp, định tuyến – chuyển mạch Cisco, quản trị hệ thống Linux và bảo mật mạng.  
-> **EN:** Hi there! I'm **Minh Long**, an IT student at **HUTECH** passionate about enterprise network architecture, Cisco routing & switching, Linux systems, and network security.
+> **VI:** Chào bạn! Mình là **Nguyễn Lý Minh Long**, sinh viên ngành Công nghệ Thông tin tại **HUTECH**. Mình đam mê thiết kế hạ tầng mạng doanh nghiệp (Cisco Routing/Switching, HA, VPN), quản trị hệ thống Linux và phát triển các công cụ / nền tảng web cho cộng đồng **Minecraft SMP (JellyVale)**.  
+> **EN:** Hi! I'm **Minh Long**, an IT student at **HUTECH** passionate about enterprise network architecture, Cisco routing & switching, Linux systems, security, and building web platforms & automation tools for **Minecraft SMP (JellyVale)**.
 
----
+<div align="center">
+  <img src="./assets/divider.svg" alt="divider" width="100%" />
+</div>
 
-### `minhlong@hutech:~$ ls -la ./skills`
-
-#### 🌐 Networking & Security
-![Cisco](https://img.shields.io/badge/Cisco%20IOS-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-0D9488?style=for-the-badge&logo=cisco&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![OSPF](https://img.shields.io/badge/OSPF-1E293B?style=for-the-badge&logoColor=38BDF8)
-![HSRP](https://img.shields.io/badge/HSRP%20%2F%20HA-1E293B?style=for-the-badge&logoColor=38BDF8)
-![IPsec VPN](https://img.shields.io/badge/IPsec%20VPN-1E293B?style=for-the-badge&logoColor=38BDF8)
-![VLAN & LACP](https://img.shields.io/badge/VLAN%20%7C%20LACP%20%7C%20STP-1E293B?style=for-the-badge&logoColor=38BDF8)
-![ACL & DMZ](https://img.shields.io/badge/NAT%20%7C%20ACL%20%7C%20DMZ-1E293B?style=for-the-badge&logoColor=38BDF8)
-
-#### 🖥️ Systems & Tools
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash%20%2F%20CLI-121011?style=for-the-badge&logo=gnubash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-### `minhlong@hutech:~$ cat ./featured-project.txt`
-
-#### 🏢 [DAMMT — Multi-Branch Enterprise Network Design](https://github.com/minhlong234576-maker/DAMMT)
-*Thiết kế & mô phỏng hạ tầng mạng doanh nghiệp đa chi nhánh bảo mật cao trên Cisco Packet Tracer (79 thiết bị).*
-
-```text
-  [ Site 1: HQ (VLAN 10-80) ]              [ WAN / ISP ]              [ Site 2: Branch (VLAN 90-140) ]
-  ┌─────────────────────────┐          ┌───────────────────┐          ┌──────────────────────────────┐
-  │  DMZ (Web/DNS/Mail/DHCP)│          │  ISP-001 ═ ISP-002│          │  coreSW3 ══LACP══ swCORE4    │
-  │  coreSW1 ══LACP══ coreSW2├────R1───┼════ IPsec VPN ════┼───R2─────┤  (HSRP Active/Standby)       │
-  │  (HSRP Active/Standby)  │  OSPF    │   AES-256 / SHA   │   OSPF   │  Access Switches (6 VLANs)   │
-  └─────────────────────────┘          └───────────────────┘          └──────────────────────────────┘
-```
-
-* **Highlights:** Collapsed Core · 14 VLANs · EtherChannel (LACP) · HSRP + Interface Track · OSPF Area 0 · Centralized DHCP + IP Helper · DMZ ACL · NAT Overload · IPsec VPN Site-to-Site.
-
----
-
-### `minhlong@hutech:~$ show statistics`
+### `minhlong@hutech:~$ ls -la ./tech-stack`
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=minhlong234576-maker&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8)](https://github.com/minhlong234576-maker)
-[![GitHub Streak](https://streak-stats.demolab.com?user=minhlong234576-maker&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8)](https://github.com/minhlong234576-maker)
+#### 🌐 Networking & Security Protocols
+<p>
+  <img src="https://img.shields.io/badge/Cisco%20IOS-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Packet%20Tracer-0D9488?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/OSPF%20Area%200-0F172A?style=for-the-badge&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/HSRP%20%2F%20LACP-0F172A?style=for-the-badge&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/IPsec%20VPN-0F172A?style=for-the-badge&logoColor=A855F7" />
+  <img src="https://img.shields.io/badge/VLAN%20%7C%20STP%20%7C%20DMZ-0F172A?style=for-the-badge&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/NAT%20%7C%20ACL-0F172A?style=for-the-badge&logoColor=22D3EE" />
+</p>
+
+#### 🖥️ Systems, Languages & Dev Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,python,ts,react,vite,git,github,vscode&theme=dark" alt="Tech Stack Icons" />
+</p>
+
+<img src="./assets/divider.svg" alt="divider" width="100%" />
 
 </div>
 
+### `minhlong@hutech:~$ cat ./featured-projects.md`
 
----
+<div align="center">
+  <a href="https://github.com/minhlong234576-maker/DAMMT">
+    <img src="./assets/topology-animated.svg" alt="Animated Enterprise Network Topology - DAMMT" width="100%" />
+  </a>
+</div>
+
+<br/>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🏢 <a href="https://github.com/minhlong234576-maker/DAMMT">DAMMT — Enterprise Network Design</a></h4>
+      <p>Thiết kế &amp; mô phỏng hạ tầng mạng doanh nghiệp đa chi nhánh (79 thiết bị) theo kiến trúc <b>Collapsed Core</b> trên Cisco Packet Tracer.</p>
+      <sub><code>Cisco IOS</code> · <code>14 VLANs</code> · <code>LACP</code> · <code>HSRP</code> · <code>OSPF</code> · <code>IPsec VPN</code> · <code>DMZ</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌸 <a href="https://github.com/minhlong234576-maker/langdinggg">JellyVale Editions — Landing Page</a></h4>
+      <p>Trang landing page dark-mode hiện đại cho máy chủ Minecraft Survival SMP đa nền tảng Java &amp; Bedrock (tối ưu 20.0 TPS).</p>
+      <sub><code>TypeScript</code> · <code>React</code> · <code>Vite</code> · <code>UI/UX</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎁 <a href="https://github.com/minhlong234576-maker/webgacha2">JellyVale Gacha — Web Store</a></h4>
+      <p>Hệ thống web gacha &amp; cửa hàng vật phẩm mở rộng tích hợp trực tiếp cho máy chủ Minecraft (PikaMC + NexoMC).</p>
+      <sub><code>Python</code> · <code>Web</code> · <code>Minecraft</code> · <code>NexoMC</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚙️ <a href="https://github.com/minhlong234576-maker/toolmc">toolmc — MC Server Automation</a></h4>
+      <p>Bộ công cụ quản trị, cấu hình và tự động hóa vận hành máy chủ Minecraft viết bằng Python.</p>
+      <sub><code>Python</code> · <code>CLI</code> · <code>Server Admin</code></sub>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <img src="./assets/divider.svg" alt="divider" width="100%" />
+</div>
+
+### `minhlong@hutech:~$ show analytics --live`
+
+<div align="center">
+
+<p>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=minhlong234576-maker&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=minhlong234576-maker&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=minhlong234576-maker&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8" alt="GitHub Streak" />
+</p>
+
+</div>
+
+<div align="center">
+  <img src="./assets/divider.svg" alt="divider" width="100%" />
+</div>
 
 ### `minhlong@hutech:~$ ./contribution-snake.sh`
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/minhlong234576-maker/minhlong234576-maker/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/minhlong234576-maker/minhlong234576-maker/output/github-contribution-grid-snake-dark.svg" alt="Animated Contribution Snake" width="100%" />
 </div>
 
----
-
+<!-- Animated Wave Footer -->
 <div align="center">
-
-```text
-> Connection established. Feel free to reach out or collaborate!
-```
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,50:0F172A,100:0284C7&height=110&section=footer&text=Connection%20Established%20%E2%80%94%20Let's%20Build%20Something%20Great!&fontSize=16&fontColor=38BDF8&fontAlignY=68&animation=fadeIn" width="100%" alt="Animated Wave Footer" />
 </div>
-

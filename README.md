@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 ```text
   __  __ ___ _   _ _   _   _     ___  _   _  ____
@@ -84,6 +84,15 @@
 
 </div>
 
+
+---
+
+### `minhlong@hutech:~$ ./contribution-snake.sh`
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/minhlong234576-maker/minhlong234576-maker/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+</div>
+
 ---
 
 <div align="center">
@@ -93,3 +102,4 @@
 ```
 
 </div>
+

@@ -12,13 +12,16 @@
 
 <!-- Quick Contact & Profile Badges -->
 <p>
+  <a href="https://www.facebook.com/share/1J8Dzsx1gB/">
+    <img src="https://img.shields.io/badge/Facebook-Minh%20Long-0B1324?style=for-the-badge&logo=facebook&logoColor=38BDF8" alt="Facebook" />
+  </a>
   <a href="mailto:minhlong234576@gmail.com">
     <img src="https://img.shields.io/badge/Email-minhlong234576%40gmail.com-0B1324?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
   </a>
   <a href="https://github.com/minhlong234576-maker">
     <img src="https://img.shields.io/badge/GitHub-minhlong234576--maker-0B1324?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
   </a>
-  <img src="https://img.shields.io/badge/Ho%20Chi%20Minh%20City-Vietnam-0B1324?style=for-the-badge&logo=googlemaps&logoColor=22D3EE" alt="Location" />
+  <img src="https://komarev.com/ghpvc/?username=minhlong234576-maker&label=VIEWS&color=0284c7&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <img src="./assets/divider.svg" alt="divider" width="100%" />
@@ -29,6 +32,8 @@
 
 <div align="center">
   <img src="./assets/terminal-about.svg" alt="Show Running Profile Terminal Card" width="100%" />
+  <br/><br/>
+  <img src="./assets/telemetry-bar.svg" alt="Live Focus Telemetry Dashboard" width="100%" />
 </div>
 
 > **VI:** Chào bạn! Mình là **Nguyễn Lý Minh Long**, sinh viên ngành Công nghệ Thông tin tại **HUTECH**. Mình đam mê thiết kế hạ tầng mạng doanh nghiệp (Cisco Routing/Switching, HA, VPN), quản trị hệ thống Linux và phát triển các công cụ / nền tảng web cho cộng đồng **Minecraft SMP (JellyVale)**.  

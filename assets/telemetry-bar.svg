@@ -1,0 +1,58 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="118" viewBox="0 0 900 118" fill="none">
+  <defs>
+    <linearGradient id="c1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0284C7"/><stop offset="100%" stop-color="#38BDF8"/></linearGradient>
+    <linearGradient id="c2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#059669"/><stop offset="100%" stop-color="#34D399"/></linearGradient>
+    <linearGradient id="c3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#4F46E5"/><stop offset="100%" stop-color="#818CF8"/></linearGradient>
+    <linearGradient id="c4" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#DB2777"/><stop offset="100%" stop-color="#F472B6"/></linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .dot { animation: pulse 2s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+  </style>
+
+  <!-- Card 1: Networking -->
+  <rect x="2" y="4" width="212" height="110" rx="12" fill="#0B1324" stroke="#1E3A5F" stroke-width="1.2"/>
+  <circle class="dot" cx="22" cy="24" r="4" fill="#38BDF8"/>
+  <text x="34" y="28" class="mono" font-size="11" font-weight="700" fill="#38BDF8">NETWORKING</text>
+  <text x="18" y="54" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">Enterprise Core</text>
+  <text x="18" y="73" class="mono" font-size="10" fill="#94A3B8">OSPF · HSRP · IPsec VPN</text>
+  <rect x="18" y="90" width="178" height="7" rx="3.5" fill="#1E293B"/>
+  <rect x="18" y="90" width="160" height="7" rx="3.5" fill="url(#c1)">
+    <animate attributeName="width" from="0" to="160" dur="1.4s" fill="freeze"/>
+  </rect>
+
+  <!-- Card 2: Systems -->
+  <rect x="230" y="4" width="212" height="110" rx="12" fill="#0B1324" stroke="#14532D" stroke-width="1.2"/>
+  <circle class="dot" cx="250" cy="24" r="4" fill="#34D399"/>
+  <text x="262" y="28" class="mono" font-size="11" font-weight="700" fill="#34D399">SYSTEMS &amp; LINUX</text>
+  <text x="246" y="54" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">Infra &amp; Security</text>
+  <text x="246" y="73" class="mono" font-size="10" fill="#94A3B8">Linux · Bash · DMZ · ACL</text>
+  <rect x="246" y="90" width="178" height="7" rx="3.5" fill="#1E293B"/>
+  <rect x="246" y="90" width="144" height="7" rx="3.5" fill="url(#c2)">
+    <animate attributeName="width" from="0" to="144" dur="1.5s" fill="freeze"/>
+  </rect>
+
+  <!-- Card 3: Dev -->
+  <rect x="458" y="4" width="212" height="110" rx="12" fill="#0B1324" stroke="#312E81" stroke-width="1.2"/>
+  <circle class="dot" cx="478" cy="24" r="4" fill="#818CF8"/>
+  <text x="490" y="28" class="mono" font-size="11" font-weight="700" fill="#818CF8">DEVELOPMENT</text>
+  <text x="474" y="54" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">Web &amp; Automation</text>
+  <text x="474" y="73" class="mono" font-size="10" fill="#94A3B8">Python · TS · React · Vite</text>
+  <rect x="474" y="90" width="178" height="7" rx="3.5" fill="#1E293B"/>
+  <rect x="474" y="90" width="150" height="7" rx="3.5" fill="url(#c3)">
+    <animate attributeName="width" from="0" to="150" dur="1.6s" fill="freeze"/>
+  </rect>
+
+  <!-- Card 4: JellyVale SMP -->
+  <rect x="686" y="4" width="212" height="110" rx="12" fill="#0B1324" stroke="#831843" stroke-width="1.2"/>
+  <circle class="dot" cx="706" cy="24" r="4" fill="#F472B6"/>
+  <text x="718" y="28" class="mono" font-size="11" font-weight="700" fill="#F472B6">MINECRAFT SMP</text>
+  <text x="702" y="54" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">JellyVale Editions</text>
+  <text x="702" y="73" class="mono" font-size="10" fill="#94A3B8">20.0 TPS · PikaMC · NexoMC</text>
+  <rect x="702" y="90" width="178" height="7" rx="3.5" fill="#1E293B"/>
+  <rect x="702" y="90" width="166" height="7" rx="3.5" fill="url(#c4)">
+    <animate attributeName="width" from="0" to="166" dur="1.7s" fill="freeze"/>
+  </rect>
+</svg>

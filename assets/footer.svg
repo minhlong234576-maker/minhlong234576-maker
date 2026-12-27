@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="110" viewBox="0 0 960 110" fill="none" role="img" aria-labelledby="footerTitle">
+  <title id="footerTitle">Connection established — let's build something great</title>
+  <defs>
+    <linearGradient id="ft-bg" x1="0" y1="0" x2="0" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090E17" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0D1726"/>
+    </linearGradient>
+    <linearGradient id="ft-line" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .dot { animation: ftPulse 2.4s ease-in-out infinite; }
+    @keyframes ftPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .dot { animation: none; opacity: 1; } }
+  </style>
+  <path d="M0 28 Q 240 8 480 28 T 960 28 V 110 H 0 Z" fill="url(#ft-bg)"/>
+  <path d="M0 28 Q 240 8 480 28 T 960 28" stroke="url(#ft-line)" stroke-width="1.5" fill="none"/>
+  <circle class="dot" cx="374" cy="62" r="4" fill="#34D399"/>
+  <text x="480" y="67" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#38BDF8">CONNECTION ESTABLISHED</text>
+  <text x="480" y="90" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Thanks for stopping by · Let's build something reliable together</text>
+</svg>
